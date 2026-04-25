@@ -135,7 +135,7 @@ const AttestationSuite = () => {
     return (
         <div style={styles.container}>
             <div style={styles.cardLarge}>
-                <h2 style={styles.title}>SOVEREIGN LEGAL TRUST</h2>
+                <h2 style={styles.title}>INSTITUTIONAL LEGAL TRUST</h2>
                 <h3 style={{color: '#a1a1aa', fontWeight: 300, marginBottom: '2rem'}}>Custody Attestation Engine</h3>
                 
                 <div style={styles.dataBox}>
